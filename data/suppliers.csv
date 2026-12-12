@@ -1,0 +1,301 @@
+supplier_id,name,nip,country,email,payment_terms_days
+SUP0001,Sokół Servis s.r.o.,9086131714,CZ,faktury@sokol-servis-cz.example,60
+SUP0002,Aster Doprava s.r.o.,5846773788,CZ,info@aster-doprava-cz.example,14
+SUP0003,Kwarc Pack Sp.j.,9214658405,PL,kontakt@kwarc-pack-pl.example,30
+SUP0004,Gamma Tech Sp.k.,8278755887,PL,office@gamma-tech-pl.example,30
+SUP0005,Cedr Logistyka Sp.j.,4396360576,PL,faktury@cedr-logistyka-pl.example,60
+SUP0006,Jodła Systeme AG,2870262179,DE,info@jodla-systeme-de.example,30
+SUP0007,Lumen Trade Sp.k.,2343161175,PL,office@lumen-trade-pl.example,14
+SUP0008,Aster Logistik KG,1050455625,DE,faktury@aster-logistik-de.example,14
+SUP0009,Fenix Energo Sp.j.,3221969379,PL,office@fenix-energo-pl.example,60
+SUP0010,Kwarc Pack sp. j.,9214658405,PL,kontakt@kwarc-pack-pl.example,30
+SUP0011,Sokół Metal S.A.,8474074824,PL,kontakt@sokol-metal-pl.example,14
+SUP0012,Helios Plast a.s.,5647436717,CZ,faktury@helios-plast-cz.example,14
+SUP0013,Karpaty Obchod a.s.,6944064094,CZ,office@karpaty-obchod-cz.example,60
+SUP0014,Polaris Pack Sp. z o.o.,8439533940,PL,office@polaris-pack-pl.example,60
+SUP0015,Vector Trans S.A.,1470952141,PL,biuro@vector-trans-pl.example,30
+SUP0016,Nova-Trade Sp.k.,6832818263,PL,biuro@nova-trade-pl.example,60
+SUP0017,Delta Metal Sp.j.,4285884247,PL,kontakt@delta-metal-pl.example,30
+SUP0018,Jodła Logistik AG,2712368513,DE,faktury@jodla-logistik-de.example,30
+SUP0019,Delta Trade Sp. z o.o.,9175496512,PL,faktury@delta-trade-pl.example,60
+SUP0020,Aster Servis s.r.o.,1985931740,CZ,info@aster-servis-cz.example,60
+SUP0021,Nova Tech Sp.j.,3004711389,PL,biuro@nova-tech-pl.example,14
+SUP0022,Fenix Serwis Sp.j.,6869261791,PL,info@fenix-serwis-pl.example,30
+SUP0023,Karpaty Metall AG,6377351583,DE,biuro@karpaty-metall-de.example,60
+SUP0024,Orion Technik AG,7431713903,DE,biuro@orion-technik-de.example,14
+SUP0025,Tytan Energo Sp.k.,3931839338,PL,kontakt@tytan-energo-pl.example,30
+SUP0026,Gamma Chemia S.A.,1422842101,PL,office@gamma-chemia-pl.example,14
+SUP0027,Meridian Serwis Sp. z o.o.,4950240264,PL,faktury@meridian-serwis-pl.example,60
+SUP0028,Fenix Tech Sp. z o.o.,8758917835,PL,biuro@fenix-tech-pl.example,60
+SUP0029,Cedr Pack Sp. z o.o.,5700766178,PL,office@cedr-pack-pl.example,60
+SUP0030,Alfa Bud Sp.j.,9569847896,PL,,30
+SUP0031,Jodła Serwis Sp. z o.o.,9367365763,PL,biuro@jodla-serwis-pl.example,30
+SUP0032,Gamma Servis s.r.o.,7545271113,CZ,faktury@gamma-servis-cz.example,14
+SUP0033,Żubr Trans Sp.j.,6280988517,PL,biuro@zubr-trans-pl.example,30
+SUP0034,Vector Obchod a.s.,3731585146,CZ,info@vector-obchod-cz.example,60
+SUP0035,Sigma Systeme GmbH,9998094026,DE,info@sigma-systeme-de.example,30
+SUP0036,Fenix Trade Sp.k.,6022961201,PL,faktury@fenix-trade-pl.example,14
+SUP0037,Nova Pack S.A.,7752545993,PL,info.nova-pack-pl.example,14
+SUP0038,Nova Trans Sp. z o.o.,39014767,PL,kontakt@nova-trans-pl.example,30
+SUP0039,Aster Trade Sp.j.,4815614976,PL,faktury@aster-trade-pl.example,60
+SUP0040,Omega Pack Sp.k.,4690034325,PL,,30
+SUP0041,Orion Technik Ag,7431713903,DE,biuro@orion-technik-de.example,14
+SUP0042,Bursztyn Chemia Sp.k.,9851606078,PL,faktury@bursztyn-chemia-pl.example,14
+SUP0043,ORION CHEMIA SP. Z O.O,6205852773,PL,office@orion-chemia-pl.example,60
+SUP0044,Vector Trade Sp.k.,7966416052,PL,office@vector-trade-pl.example,14
+SUP0045,Karpaty Bud Sp.j.,2613696817,PL,faktury@karpaty-bud-pl.example,30
+SUP0046,Atlas-Chemia S.A.,3266093797,PL,info@atlas-chemia-pl.example,30
+SUP0047,Atlas Logistyka Sp.k.,4521818834,PL,faktury@atlas-logistyka-pl.example,30
+SUP0048,Omega Bud Sp.k.,4124329210,PL,kontakt@omega-bud-pl.example,14
+SUP0049,Tytan Serwis Sp.j.,,PL,info@tytan-serwis-pl.example,30
+SUP0050,Kwarc Logistik KG,5905814774,DE,faktury@kwarc-logistik-de.example,14
+SUP0051,Dąb Bud Sp. z o.o.,5119986791,PL,faktury@dab-bud-pl.example,60
+SUP0052,Vector Logistyka Sp. z o.o.,4597820719,PL,info@vector-logistyka-pl.example,30
+SUP0053,Polaris Serwis Sp. z o.o.,3037788925,PL,office@polaris-serwis-pl.example,30
+SUP0054,Jodła Bud Sp.k.,7659051510,PL,faktury@jodla-bud-pl.example,60
+SUP0055,Nova Stavby a.s.,5925192548,CZ,faktury@nova-stavby-cz.example,60
+SUP0056,Zenit Pack Sp.j.,2486528162,PL,kontakt at zenit-pack-pl.example,60
+SUP0057,Aster Serwis Sp.k.,6423573321,PL,biuro.aster-serwis-pl.example,14
+SUP0058,Atlas Serwis Sp. z o.o.,2888059290,PL,faktury@atlas-serwis-pl.example,30
+SUP0059,Vector Handel GmbH,3927065379,DE,kontakt@vector-handel-de.example,60
+SUP0060,Wierzba Tech Sp.k.,4834735971,PL,info@wierzba-tech-pl.example,30
+SUP0061,Lumen Tech sp. k.,3382825869,PL,biuro@lumen-tech-pl.example,30
+SUP0062,Jodła Chemia Sp.k.,8581814121,PL,info@jodla-chemia-pl.example,30
+SUP0063,Aster Bud Sp.j.,3613750606,PL,office@aster-bud-pl.example,30
+SUP0064,Fenix Pack Sp.k.,7153051523,PL,kontakt@fenix-pack-pl.example,14
+SUP0065,Sigma Chemia Sp. z o.o.,8277901045,PL,,14
+SUP0066,Tytan Pack S.A.,9614341037,PL,office@tytan-pack-pl.example,30
+SUP0067,Aster Pack Sp.j.,2798089324,PL,biuro@aster-pack-pl.example,30
+SUP0068,Orion Systeme AG,6396218514,DE,biuro@orion-systeme-de.example,60
+SUP0069,Omega Servis s.r.o.,8065405152,CZ,info@omega-servis-cz.example,14
+SUP0070,Orion Chemia Sp. z o.o.,6205852773,PL,office@orion-chemia-pl.example,60
+SUP0071,Zenit Werke GmbH,2704303054,DE,kontakt@zenit-werke-de.example,30
+SUP0072,Kobalt Stroje a.s.,2566765272,CZ,office.kobalt-stroje-cz.example,60
+SUP0073,Żubr Kovo a.s.,9416169282,CZ,faktury@zubr-kovo-cz.example,30
+SUP0074,Polaris Metall AG,2544796271,DE,biuro@polaris-metall-de.example,30
+SUP0075,Alfa Technik AG,6964016589,DE,biuro@alfa-technik-de.example,60
+SUP0076,Jodła Systeme Ag,2870262179,DE,info@jodla-systeme-de.example,30
+SUP0077,Zenit Bud S.A.,3970213554,PL,biuro@zenit-bud-pl.example,30
+SUP0078,Zenit Chemia Sp. z o.o.,3755719285,PL,office@zenit-chemia-pl.example,30
+SUP0079,Vector Chemie AG,5310278689,DE,faktury@vector-chemie-de.example,14
+SUP0080,Sokół Bud Sp.k.,8394731214,PL,faktury@sokol-bud-pl.example,30
+SUP0081,Aster Logistyka S.A.,2551884421,PL,info@aster-logistyka-pl.example,60
+SUP0082,Lumen Metal S.A.,9313237055,PL,faktury@lumen-metal-pl.example,60
+SUP0083,Helios Trans Sp.k.,9291146781,PL,info@helios-trans-pl.example,30
+SUP0084,Sokół Logistyka Sp.j.,2251778525,PL,office@sokol-logistyka-pl.example,60
+SUP0085,Nova Serwis S.A.,7801824228,PL,kontakt@nova-serwis-pl.example,30
+SUP0086,Meridian Systeme KG,59818299237,DE,kontakt@meridian-systeme-de.example,14
+SUP0087,Omega Energo Sp.k.,1010943962,PL,office@omega-energo-pl.example,60
+SUP0088,Nova Logistik KG,8844736477,DE,biuro@nova-logistik-de.example,14
+SUP0089,Nova Metall KG,3767735924,DE,biuro@nova-metall-de.example,30
+SUP0090,Atlas Metall KG,,DE,faktury@atlas-metall-de.example,30
+SUP0091,Zenit Bau GmbH,8321046961,DE,faktury@zenit-bau-de.example,14
+SUP0092,Kwarc Metal S.A.,6327877478,PL,faktury@kwarc-metal-pl.example,14
+SUP0093,Żubr Bud Sp. z o.o.,9733950044,PL,info@zubr-bud-pl.example,30
+SUP0094,Orion Tech Sp.j.,9016245654,PL,faktury@orion-tech-pl.example,brak
+SUP0095,Lumen Chemia Sp.j.,9499121650,PL,biuro@lumen-chemia-pl.example,30
+SUP0096,Aster  Logistyka S.A.,2551884421,PL,info@aster-logistyka-pl.example,60
+SUP0097,Beta Logistyka Sp.k.,6787298256,PL,kontakt@beta-logistyka-pl.example,60
+SUP0098,Kwarc Chemia Sp.k.,7949588879,PL,kontakt@kwarc-chemia-pl.example,60
+SUP0099,Kwarc Technik KG,8055169402,DE,faktury@kwarc-technik-de.example,60
+SUP0100,Jodła Logistyka Sp.j.,4097289623,PL,faktury@jodla-logistyka-pl.example,60
+SUP0101,Alfa Serwis S.A.,2307562634,PL,,30
+SUP0102,Bałtyk Metal Sp.j.,3838578657,PL,biuro@baltyk-metal-pl.example,14
+SUP0103,Polaris Energo Sp.j.,,PL,office@polaris-energo-pl.example,60
+SUP0104,Jodła Tech Sp.k.,5437575849,PL,kontakt@jodla-tech-pl.example,30
+SUP0105,Nova  Logistyka Sp. z o.o.,8660728321,PL,faktury@nova-logistyka-pl.example,60
+SUP0106,Omega Technik GmbH,9665240412,DE,office@omega-technik-de.example,30
+SUP0107,Fenix Servis a.s.,8338484217,CZ,faktury@fenix-servis-cz.example,60
+SUP0108,Alfa Trade S.A.,2208267731,PL,kontakt@alfa-trade-pl.example,30
+SUP0109,Beta Trans Sp.k.,1672400491,PL,,60
+SUP0110,Gamma Metall GmbH,5788728741,DE,faktury@gamma-metall-de.example,14
+SUP0111,Granit Chemie GmbH,3742054932,DE,faktury at granit-chemie-de.example,14
+SUP0112,Gamma Chemie KG,7851612273,DE,info@gamma-chemie-de.example,30
+SUP0113,Kobalt Tech S.A.,5637454990,PL,biuro@kobalt-tech-pl.example,14
+SUP0114,Sigma Trans Sp.k.,4017426846,PL,faktury@sigma-trans-pl.example,60
+SUP0115,Kobalt Bud Sp. z o.o.,6933272794,PL,faktury@kobalt-bud-pl.example,30
+SUP0116,Helios Handel AG,8833918789,DE,office@helios-handel-de.example,60
+SUP0117,Cedr Doprava a.s.,,CZ,biuro@cedr-doprava-cz.example,30
+SUP0118,Atlas Elektro a.s.,,CZ,biuro@atlas-elektro-cz.example,60
+SUP0119,Granit Logistik AG,1874064033,DE,info@granit-logistik-de.example,60
+SUP0120,Vector Chemia Sp. z o.o.,7518017043,PL,biuro@vector-chemia-pl.example,30
+SUP0121,Zenit Plast s.r.o.,7567661821,CZ,kontakt@zenit-plast-cz.example,60
+SUP0122,Zenit Logistik AG,3868230048,DE,biuro@zenit-logistik-de.example,30
+SUP0123,Atlas Trade Sp.j.,7337524316,PL,,14
+SUP0124,Bursztyn Energo Sp.j.,1331190791,PL,office@bursztyn-energo-pl.example,60
+SUP0125,Wierzba Werke KG,4067383027,DE,biuro@wierzba-werke-de.example,60
+SUP0126,Granit Logistyka Sp.k.,6995342835,PL,kontakt@granit-logistyka-pl.example,30
+SUP0127,Jodła Trans Sp.k.,1892687052,PL,faktury@jodla-trans-pl.example,60
+SUP0128,Granit Systeme KG,9566246280,DE,info@granit-systeme-de.example,30
+SUP0129,Aster Bau GmbH,5270866887,DE,kontakt@aster-bau-de.example,14
+SUP0130,Meridian Tech Sp.j.,1469901391,PL,kontakt.meridian-tech-pl.example,60
+SUP0131,Bursztyn Serwis S.A.,4540331731,PL,info@bursztyn-serwis-pl.example,60
+SUP0132,Lumen Serwis S.A.,4854678549,PL,info@lumen-serwis-pl.example,30
+SUP0133,Tytan Trade Sp.k.,8717535568,PL,office@tytan-trade-pl.example,14
+SUP0134,Gamma Logistyka S.A.,1489964236,PL,kontakt@gamma-logistyka-pl.example,30
+SUP0135,Tytan Tech S.A.,4785477723,PL,info@tytan-tech-pl.example,60
+SUP0136,Alfa Chemia Sp.k.,3872808016,PL,kontakt@alfa-chemia-pl.example,brak
+SUP0137,Cedr Obchod s.r.o.,7231203876,CZ,biuro@cedr-obchod-cz.example,30
+SUP0138,Atlas Metal Sp. z o.o.,8700886004,PL,officeatlas-metal-pl.example,60
+SUP0139,Sokół-Bud Sp.k.,8394731214,PL,faktury@sokol-bud-pl.example,30
+SUP0140,Orion Trade Sp.k.,4398454614,PL,,30
+SUP0141,Orion Trans Sp.j.,4341016665,PL,info@orion-trans-pl.example,60
+SUP0142,Kobalt Serwis Sp.j.,1217659186,PL,biuro@kobalt-serwis-pl.example,14
+SUP0143,Cedr Tech S.A.,8401489028,PL,kontakt@cedr-tech-pl.example,30
+SUP0144,Lumen Bau GmbH,3614293967,DE,kontakt@lumen-bau-de.example,60
+SUP0145,Zenit Trans Sp.k.,3185016315,PL,info@zenit-trans-pl.example,30
+SUP0146,Kwarc Chemie KG,7504773585,DE,office@kwarc-chemie-de.example,30
+SUP0147,Granit Tech Sp.j.,7194311429,PL,kontakt@granit-tech-pl.example,30
+SUP0148,Kobalt Energo S.A.,6511047543,PL,info@kobalt-energo-pl.example,14
+SUP0149,Karpaty Pack S.A.,3678886107,PL,biuro@karpaty-pack-pl.example,14
+SUP0150,Nova Bud Sp.k.,2995604664,PL,office@nova-bud-pl.example,14
+SUP0151,DĄB LOGISTYKA SP.K,7557431321,PL,faktury@dab-logistyka-pl.example,60
+SUP0152,Sigma Tech S.A.,9262244475,PL,office@sigma-tech-pl.example,14
+SUP0153,Polaris Trade Sp. z o.o.,7464715439,PL,kontakt@polaris-trade-pl.example,brak
+SUP0154,Orion Metal Sp.j.,4712406597,PL,office@orion-metal-pl.example,30
+SUP0155,Kwarc Logistyka Sp.k.,6692459372,PL,info@kwarc-logistyka-pl.example,30
+SUP0156,Kwarc Werke GmbH,6479356466,DE,info@kwarc-werke-de.example,30
+SUP0157,Fenix Handel GmbH,498280737,DE,office@fenix-handel-de.example,30
+SUP0158,Lumen Pack Sp. z o.o.,8243426619,PL,info@lumen-pack-pl.example,30
+SUP0159,Lumen Kovo a.s.,7886805892,CZ,office@lumen-kovo-cz.example,60
+SUP0160,Cedr Plast s.r.o.,4756798258,CZ,,14
+SUP0161,Sokół Serwis Sp.j.,5611254577,PL,biuro@sokol-serwis-pl.example,14
+SUP0162,Bałtyk Chemia Sp.j.,8177514018,PL,faktury@baltyk-chemia-pl.example,14
+SUP0163,Lumen Tech Sp.k.,3382825869,PL,biuro@lumen-tech-pl.example,30
+SUP0164,Atlas Chemia S.A.,3266093797,PL,info@atlas-chemia-pl.example,30
+SUP0165,Sigma Logistyka Sp.j.,4341918250,PL,biuro@sigma-logistyka-pl.example,30
+SUP0166,Beta Tech S.A.,2557924995,PL,info@beta-tech-pl.example,14
+SUP0167,Kobalt Metal S.A.,2341252867,PL,faktury@kobalt-metal-pl.example,30
+SUP0168,Wierzba Trade S.A.,,PL,office@wierzba-trade-pl.example,30
+SUP0169,Zenit Energo S.A.,6790507238,PL,kontakt@zenit-energo-pl.example,30
+SUP0170,Vector Pack Sp.j.,8677219038,PL,info@vector-pack-pl.example,30
+SUP0171,Bałtyk Logistik GmbH,4842797886,DE,faktury@baltyk-logistik-de.example,14
+SUP0172,Helios Systeme KG,5858078367,DE,biuro@helios-systeme-de.example,brak
+SUP0173,Aster Handel KG,507451713,DE,kontakt@aster-handel-de.example,14
+SUP0174,Alfa Bau KG,69629233087,DE,office@alfa-bau-de.example,60
+SUP0175,Alfa Logistyka Sp.k.,5982544944,PL,office@alfa-logistyka-pl.example,60
+SUP0176,Karpaty Trans Sp. z o.o.,7729466714,PL,kontakt@karpaty-trans-pl.example,60
+SUP0177,Tytan Metal Sp. z o.o.,9457759017,PL,info@tytan-metal-pl.example,60
+SUP0178,Kobalt Trans Sp.j.,2863637454,PL,faktury@kobalt-trans-pl.example,30
+SUP0179,Polaris Werke AG,3975001704,DE,office@polaris-werke-de.example,14
+SUP0180,Atlas Trans S.A.,80632424,PL,info@atlas-trans-pl.example,60
+SUP0181,Nova Plast a.s.,2520643610,CZ,faktury.nova-plast-cz.example,60
+SUP0182,Nova Chemia Sp. z o.o.,4712938704,PL,biuro@nova-chemia-pl.example,14
+SUP0183,Beta Stroje a.s.,7271361110,CZ,biuro@beta-stroje-cz.example,30
+SUP0184,Żubr Logistyka Sp.k.,3622189090,PL,faktury@zubr-logistyka-pl.example,60
+SUP0185,Delta Metall GmbH,6326973116,DE,info@delta-metall-de.example,14
+SUP0186,Gamma Trans Sp. z o.o.,7565234138,PL,office@gamma-trans-pl.example,60
+SUP0187,Delta Stroje a.s.,5389836400,CZ,biuro@delta-stroje-cz.example,14
+SUP0188,Aster Chemia Sp.j.,,PL,info@aster-chemia-pl.example,14
+SUP0189,Delta Logistyka Sp.j.,7582710914,PL,office@delta-logistyka-pl.example,14
+SUP0190,Lumen Technik AG,1068486667,DE,kontakt@lumen-technik-de.example,14
+SUP0191,Jodła Trade S.A.,2418328568,PL,faktury@jodla-trade-pl.example,60
+SUP0192,Dąb Trans Sp. z o.o.,7303161792,PL,faktury@dab-trans-pl.example,60
+SUP0193,Kobalt Pack Sp. z o.o.,3102027582,PL,faktury@kobalt-pack-pl.example,60
+SUP0194,Helios Trade Sp.k.,6241056488,PL,kontakt.helios-trade-pl.example,14
+SUP0195,Omega Logistyka Sp.k.,6241913805,PL,office@omega-logistyka-pl.example,14
+SUP0196,Delta Tech Sp. z o.o.,1756220865,PL,kontakt@delta-tech-pl.example,14
+SUP0197,Delta Pack Sp.k.,3380617440,PL,kontakt@delta-pack-pl.example,30
+SUP0198,Vector Metall GmbH,805349493142,DE,office@vector-metall-de.example,30
+SUP0199,Beta Chemie AG,8383206036,DE,office@beta-chemie-de.example,60
+SUP0200,Bursztyn Trade Sp.k.,6064138363,PL,biuro@bursztyn-trade-pl.example,30
+SUP0201,Meridian Bud Sp. z o.o.,5103865719,PL,kontakt@meridian-bud-pl.example,60
+SUP0202,Orion Logistyka Sp. z o.o.,3619906239,PL,office@orion-logistyka-pl.example,30
+SUP0203,Dąb Logistyka Sp.k.,7557431321,PL,faktury@dab-logistyka-pl.example,60
+SUP0204,Bursztyn Bud Sp. z o.o.,2277561853,PL,kontakt@bursztyn-bud-pl.example,14
+SUP0205,Kobalt Bau AG,8411249030,DE,faktury@kobalt-bau-de.example,30
+SUP0206,Gamma Trade S.A.,4568044201,PL,biuro@gamma-trade-pl.example,30
+SUP0207,Dąb Energo Sp.j.,9317121007,PL,office@dab-energo-pl.example,14
+SUP0208,Tytan Werke GmbH,7519941014,DE,kontakt@tytan-werke-de.example,14
+SUP0209,Cedr Trans Sp.j.,2510702966,PL,kontakt@cedr-trans-pl.example,60
+SUP0210,Jodła Bau AG,1662532446,DE,info@jodla-bau-de.example,30
+SUP0211,Helios Chemia S.A.,4476870144,PL,biuro@helios-chemia-pl.example,30
+SUP0212,Gamma Handel GmbH,4838065786,DE,info@gamma-handel-de.example,30
+SUP0213,Bałtyk Systeme AG,9564205934,DE,office@baltyk-systeme-de.example,14
+SUP0214,Bursztyn Elektro a.s.,8859321334,CZ,biuro@bursztyn-elektro-cz.example,30
+SUP0215,Cedr Bau KG,4965223958,DE,biuro@cedr-bau-de.example,60
+SUP0216,Meridian Werke KG,1599293783,DE,faktury@meridian-werke-de.example,30
+SUP0217,Granit Serwis S.A.,1593252501,PL,info@granit-serwis-pl.example,14
+SUP0218,Bursztyn Metal S.A.,3185156915,PL,office@bursztyn-metal-pl.example,30
+SUP0219,Kwarc Kovo a.s.,3267528955,CZ,faktury@kwarc-kovo-cz.example,14
+SUP0220,Meridian Metal S.A.,5422096901,PL,info@meridian-metal-pl.example,14
+SUP0221,Żubr Serwis Sp.k.,4917251359,PL,office@zubr-serwis-pl.example,30
+SUP0222,Delta Chemia S.A.,6704331549,PL,biuro@delta-chemia-pl.example,14
+SUP0223,Sigma Chemie KG,,DE,biuro@sigma-chemie-de.example,60
+SUP0224,Alfa Pack Sp.j.,8932710402,PL,biuro@alfa-pack-pl.example,30
+SUP0225,Cedr Energo Sp.k.,2526218150,PL,biuro@cedr-energo-pl.example,60
+SUP0226,Aster Tech Sp.j.,7296201532,PL,biuro@aster-tech-pl.example,14
+SUP0227,Orion Doprava a.s.,9444310692,CZ,office@orion-doprava-cz.example,60
+SUP0228,Polaris Trans Sp.j.,1506149735,PL,kontakt@polaris-trans-pl.example,14
+SUP0229,Lumen Trans Sp. z o.o.,3417146771,PL,kontakt@lumen-trans-pl.example,60
+SUP0230,Omega Chemie AG,9625652700,DE,biuro@omega-chemie-de.example,30
+SUP0231,Wierzba Stroje a.s.,53490211,CZ,info@wierzba-stroje-cz.example,60
+SUP0232,Wierzba Energo Sp.j.,4806868795,PL,office@wierzba-energo-pl.example,14
+SUP0233,Bursztyn Tech Sp.j.,2722332066,PL,faktury@bursztyn-tech-pl.example,14
+SUP0234,Dąb Stavby a.s.,3945116868,CZ,kontakt@dab-stavby-cz.example,60
+SUP0235,Cedr Werke AG,9709986162,DE,faktury@cedr-werke-de.example,brak
+SUP0236,Bałtyk Trans S.A.,2191485646,PL,office@baltyk-trans-pl.example,30
+SUP0237,Sokół Tech Sp.j.,8024629966,PL,office@sokol-tech-pl.example,14
+SUP0238,Aster Energo Sp.j.,4074505448,PL,faktury@aster-energo-pl.example,30
+SUP0239,Helios Kovo a.s.,4247546910,CZ,biuro@helios-kovo-cz.example,14
+SUP0240,Żubr Pack Sp.j.,9628902333,PL,kontakt@zubr-pack-pl.example,14
+SUP0241,Cedr Serwis S.A.,8053457864,PL,biuro@cedr-serwis-pl.example,60
+SUP0242,Sigma Serwis Sp. z o.o.,457972798,PL,biuro@sigma-serwis-pl.example,30
+SUP0243,Orion Energo Sp.k.,5140602931,PL,kontakt@orion-energo-pl.example,14
+SUP0244,Sigma Pack S.A.,5680072299,PL,kontakt@sigma-pack-pl.example,14
+SUP0245,Granit Trans S.A.,5466574373,PL,faktury@granit-trans-pl.example,30
+SUP0246,Sokół Pack Sp.j.,2085899444,PL,office@sokol-pack-pl.example,60
+SUP0247,Tytan Technik GmbH,2545444321,DE,info@tytan-technik-de.example,60
+SUP0248,Polaris Chemia S.A.,7520744667,PL,,30
+SUP0249,Kobalt Elektro s.r.o.,4538758427,CZ,office@kobalt-elektro-cz.example,60
+SUP0250,Lumen Energo S.A.,6346554948,PL,faktury@lumen-energo-pl.example,30
+SUP0251,Granit Plast s.r.o.,1999173812,CZ,info@granit-plast-cz.example,60
+SUP0252,Gamma Bud Sp.j.,5602235698,PL,office@gamma-bud-pl.example,30
+SUP0253,Omega Chemia S.A.,3175250073,PL,faktury@omega-chemia-pl.example,30
+SUP0254,Bałtyk Servis s.r.o.,3712966663,CZ,kontakt@baltyk-servis-cz.example,30
+SUP0255,Żubr Doprava a.s.,1835058301,CZ,biuro@zubr-doprava-cz.example,60
+SUP0256,Polaris Doprava s.r.o.,3104478981,CZ,kontakt@polaris-doprava-cz.example,30
+SUP0257,Meridian Doprava a.s.,6753260335,CZ,kontakt@meridian-doprava-cz.example,60
+SUP0258,Gamma Metal S.A.,1982150640,PL,kontakt@gamma-metal-pl.example,60
+SUP0259,Orion Bud Sp. z o.o.,1100167616,PL,office@orion-bud-pl.example,60
+SUP0260,Granit Pack Sp.k.,330461849342,PL,info@granit-pack-pl.example,60
+SUP0261,Bałtyk  Systeme AG,9564205934,DE,office@baltyk-systeme-de.example,14
+SUP0262,GAMMA HANDEL GMBH,4838065786,DE,info@gamma-handel-de.example,30
+SUP0263,Vector Metal S.A.,2891411733,PL,info.vector-metal-pl.example,60
+SUP0264,Fenix Bud S.A.,9356420872,PL,faktury@fenix-bud-pl.example,14
+SUP0265,Sokół Systeme KG,6300119725,DE,info@sokol-systeme-de.example,14
+SUP0266,Alfa Plast s.r.o.,5374470128,CZ,biuro@alfa-plast-cz.example,14
+SUP0267,Cedr Metal Sp.k.,6611002250,PL,faktury@cedr-metal-pl.example,30
+SUP0268,Dąb Servis a.s.,5155216677,CZ,office@dab-servis-cz.example,30
+SUP0269,Cedr Chemia Sp.j.,8972965901,PL,info@cedr-chemia-pl.example,60
+SUP0270,Delta Energo S.A.,8167014509,PL,info@delta-energo-pl.example,60
+SUP0271,Atlas Bud S.A.,3890028777,PL,faktury@atlas-bud-pl.example,14
+SUP0272,Aster Trans Sp. z o.o.,6354083860,PL,info@aster-trans-pl.example,30
+SUP0273,Beta Energo S.A.,8016608808,PL,biuro@beta-energo-pl.example,14
+SUP0274,Atlas Tech Sp.k.,9375503754,PL,office@atlas-tech-pl.example,60
+SUP0275,Sokół Doprava a.s.,8113055484,CZ,faktury@sokol-doprava-cz.example,60
+SUP0276,Żubr Chemia Sp.k.,,PL,biuro@zubr-chemia-pl.example,14
+SUP0277,Bałtyk Bud Sp. z o.o.,8982708086,PL,info@baltyk-bud-pl.example,30
+SUP0278,Delta Plast a.s.,3922169950,CZ,office@delta-plast-cz.example,60
+SUP0279,Bałtyk Serwis Sp.j.,4465472262,PL,info@baltyk-serwis-pl.example,60
+SUP0280,Sigma Metal Sp.k.,6833394523,PL,office@sigma-metal-pl.example,60
+SUP0281,Wierzba Bau KG,9851587990,DE,kontakt@wierzba-bau-de.example,60
+SUP0282,Atlas Chemie KG,9460810627,DE,info@atlas-chemie-de.example,14
+SUP0283,Sigma Metall K.G.,2901581449,DE,office@sigma-metall-de.example,60
+SUP0284,Bałtyk Logistyka Sp. z o.o.,5244204380,PL,kontakt@baltyk-logistyka-pl.example,14
+SUP0285,Żubr Technik AG,2983863845,DE,info@zubr-technik-de.example,60
+SUP0286,Cedr Bud Sp. z o.o.,7658004394,PL,info@cedr-bud-pl.example,30
+SUP0287,Meridian Energo S.A.,9933472129,PL,faktury@meridian-energo-pl.example,14
+SUP0288,Bursztyn Logistyka Sp. z o.o.,1648422945,PL,info@bursztyn-logistyka-pl.example,14
+SUP0289,Vector Serwis Sp.k.,3025909470,PL,info@vector-serwis-pl.example,60
+SUP0290,Nova Trade Sp.k.,6832818263,PL,biuro@nova-trade-pl.example,60
+SUP0291,Fenix Werke KG,2533555434,DE,info@fenix-werke-de.example,60
+SUP0292,Sokół Technik KG,9015739934,DE,info@sokol-technik-de.example,14
+SUP0293,Aster Elektro a.s.,2648408584,CZ,info@aster-elektro-cz.example,60
+SUP0294,Sigma Obchod a.s.,1435811284,CZ,info@sigma-obchod-cz.example,60
+SUP0295,Zenit Logistyka Sp. z o.o.,,PL,biuro@zenit-logistyka-pl.example,14
+SUP0296,Sigma Obchod A.S.,1435811284,CZ,info@sigma-obchod-cz.example,60
+SUP0297,Sokół Plast a.s.,1110248196,CZ,,14
+SUP0298,Beta Metal Sp.k.,7766506187,PL,info@beta-metal-pl.example,14
+SUP0299,Sigma Metall KG,2901581449,DE,office@sigma-metall-de.example,60
+SUP0300,Nova Logistyka Sp. z o.o.,8660728321,PL,faktury@nova-logistyka-pl.example,60
